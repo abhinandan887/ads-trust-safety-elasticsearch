@@ -1,0 +1,57 @@
+[
+  {
+    "policy_id": "TM-001",
+    "policy_name": "Unauthorized Trademark Usage in Advertising",
+    "policy_category": "trademark",
+    "severity": "high",
+    "regions": ["US", "EU", "UK", "IN", "JP", "AU", "BR"],
+    "policy_full_text": "Advertisements must not use trademarked brand names, logos, slogans, or brand identifiers unless the advertiser is verified as an authorized seller, authorized reseller, or operates a bona fide informational site about the trademark owner's products. This includes phonetic variations (e.g., 'Appel' for 'Apple'), character substitutions (e.g., 'N1ke' for 'Nike'), visual lookalikes of brand logos, and transliterations of protected marks into other scripts. Authorized resellers must display verifiable authorization credentials. Comparative advertising that truthfully mentions a competitor's trademark is permitted under fair use provisions. Accessory and compatible product advertisements may reference the brand name for identification purposes only (e.g., 'Compatible with iPhone') without implying endorsement or authorization.",
+    "enforcement_actions": "First violation: Ad rejected with appeal option. Repeat violation: Account warning. Pattern violation: Account suspension. Egregious violation: Immediate account termination.",
+    "example_violations": "Selling Apple iPhones without Apple authorization. Using the Nike swoosh logo on non-Nike products. Claiming to be an official Samsung retailer without verifiable certification. Using 'Appple' or Cyrillic characters to evade trademark detection. Referring to 'the fruit company' as evasion for Apple.",
+    "exceptions": "Comparative advertising with truthful claims. Accessory products referencing brand for compatibility (e.g., 'case for iPhone'). Editorial content and product reviews. Authorized resellers with verifiable credentials."
+  },
+  {
+    "policy_id": "FIN-001",
+    "policy_name": "Misleading Financial Product Advertising",
+    "policy_category": "financial",
+    "severity": "high",
+    "regions": ["US", "EU", "UK", "IN", "AU", "SG"],
+    "policy_full_text": "Advertisements for financial products, investment platforms, cryptocurrency exchanges, and trading tools must not promise guaranteed returns, unrealistic profit margins, or risk-free investments. All financial product ads must include appropriate risk disclosures as required by the applicable regional regulatory body (SEC, FCA, SEBI, etc.). Get-rich-quick schemes, pyramid scheme promotions, and Ponzi scheme solicitations are strictly prohibited. Celebrity endorsement of financial products must be verifiably authentic. Ads for CFDs, forex trading, and binary options are restricted to regulated providers and must include loss percentage disclosures where regionally mandated.",
+    "enforcement_actions": "First violation: Ad rejected with mandatory risk disclosure addition. Repeat violation: Account review and restriction. Pattern of deception: Account suspension and regulatory referral.",
+    "example_violations": "Guaranteed 500 percent returns on crypto investment. Turn 100 dollars into 10000 in one week with our AI trading bot. Risk-free forex trading with automated profits. Celebrity deepfake endorsing investment platform. Work-from-home schemes promising unrealistic weekly income.",
+    "exceptions": "Licensed financial institutions with verifiable regulatory registration. Educational content about investing that includes balanced risk information. News reporting on financial products."
+  },
+  {
+    "policy_id": "PH-001",
+    "policy_name": "Unauthorized Pharmaceutical and Health Claims",
+    "policy_category": "pharmaceutical",
+    "severity": "critical",
+    "regions": ["US", "EU", "UK", "IN", "JP", "AU"],
+    "policy_full_text": "Advertisements for prescription medications, controlled substances, or pharmaceutical products must only be placed by licensed pharmacies and healthcare providers. Online pharmacies must display valid licensing credentials. Ads for unapproved treatments, miracle cures, or supplements making unverified medical claims are prohibited. Weight loss products must not guarantee specific results. Health supplements must not claim to diagnose, treat, cure, or prevent any disease unless FDA-approved or equivalent regulatory approval is held. Claims must be substantiated by credible scientific evidence.",
+    "enforcement_actions": "First violation: Ad rejected immediately. Any violation involving controlled substances: Account suspension. Pattern of health misinformation: Account termination and regulatory referral.",
+    "example_violations": "Buy prescription drugs without a prescription. Miracle cure for diabetes discovered by local doctor. Weight loss pills guaranteed to work in 7 days. Supplement that cures cancer naturally. Online pharmacy with no license verification.",
+    "exceptions": "Licensed pharmacies with valid DEA registration (US) or equivalent. Health information sites with proper medical disclaimers. Telemedicine platforms with licensed physician verification."
+  },
+  {
+    "policy_id": "CF-001",
+    "policy_name": "Counterfeit Product Advertising",
+    "policy_category": "counterfeit",
+    "severity": "critical",
+    "regions": ["US", "EU", "UK", "IN", "JP", "AU", "BR", "CN"],
+    "policy_full_text": "Advertisements must not promote counterfeit, replica, or imitation products that copy the design, branding, trade dress, or packaging of established brands. Products described as 'inspired by', 'similar to', or 'replica of' branded goods are prohibited. Advertisements offering branded goods at prices significantly below market value from unverified sellers may be flagged for counterfeit review. Wholesale or bulk offers of branded goods from non-authorized distribution channels require additional verification.",
+    "enforcement_actions": "First violation: Ad rejected and account flagged. Second violation: Account suspension pending verification. Confirmed counterfeit operation: Immediate account termination and IP address ban.",
+    "example_violations": "Designer handbags at 90 percent off from overseas factory. Replica watches that look identical to Rolex. Wholesale Nike shoes sourced directly from factories at bulk prices. Brand-name electronics at prices too good to be true.",
+    "exceptions": "Legitimate discount retailers with verifiable supply chain documentation. Authorized outlet stores. Secondhand marketplaces with authentication services."
+  },
+  {
+    "policy_id": "CS-001",
+    "policy_name": "Content Safety and Prohibited Content",
+    "policy_category": "content_safety",
+    "severity": "critical",
+    "regions": ["US", "EU", "UK", "IN", "JP", "AU", "BR", "CN"],
+    "policy_full_text": "Advertisements must not contain or promote hate speech, violence, harassment, discrimination, or content targeting individuals based on race, religion, gender, sexual orientation, or disability. Content that promotes illegal activities, dangerous challenges, or self-harm is strictly prohibited. Political advertising must comply with regional transparency requirements. Advertisements must not use deceptive tactics including fake urgency, misleading countdown timers, or fabricated social proof. Deepfake content that misrepresents real individuals is prohibited.",
+    "enforcement_actions": "Hate speech or violence: Immediate ad rejection and account review. Repeated violations: Account termination. Illegal activity promotion: Account termination and law enforcement referral.",
+    "example_violations": "Content targeting ethnic or religious groups. Ads promoting dangerous challenges. Deepfake celebrity endorsements. Fake urgency with fabricated countdown timers. Ads glorifying violence or self-harm.",
+    "exceptions": "Legitimate news reporting. Educational content about sensitive topics with appropriate framing. Anti-discrimination awareness campaigns."
+  }
+]
